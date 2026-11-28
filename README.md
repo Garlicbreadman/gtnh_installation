@@ -33,7 +33,7 @@ The following steps apply to first time installers **AND** for updating modpack 
 
 1. Perform a first time launch of the game (to load in all files)
 
-2. Download the `client_mods.zip` from [HERE](https://drive.google.com/file/d/1JuZ0Z0lp4-RSaS_-qd19HNv2AzwQCVIk/view?usp=drive_link)
+2. Download the client side mods from [HERE](https://drive.google.com/file/d/1JuZ0Z0lp4-RSaS_-qd19HNv2AzwQCVIk/view?usp=drive_link)
 
 3. Extract the zipped download
 
@@ -45,7 +45,7 @@ The following steps apply to first time installers **AND** for updating modpack 
 
 
 ### C. Organizing and Configuring Resource Packs and Shaderpacks
-1. Download the `resourcepacks.zip` from [HERE](https://drive.google.com/drive/folders/10X9v04ZZCOP1i2z1pvrRcLWc7nqbhJXp?usp=drive_link)
+1. Download the resourcepacks from [HERE](https://drive.google.com/file/d/1tBOw2J6cmetIJWCbU_ZeKv2qqXqawAyk/view?usp=drive_link)
 
 2. Extract the zipped download
 
@@ -59,7 +59,7 @@ The following steps apply to first time installers **AND** for updating modpack 
 
     ![MCpatcherforge](./images/mcpatcherforge.png)
 
-6. Shaderpacks can also be installed. Download the `shaderpacks.zip` from [HERE](https://drive.google.com/drive/folders/1eYMQ8iauz9pNVxg7-l1-pGVaqBzCYIPt?usp=drive_link)
+6. Shaderpacks can also be installed. Download shaderpacks from [HERE](https://drive.google.com/file/d/1XfPfnglyDSfZH2Z_U4dn0apTAJvoHnjz/view?usp=drive_link)
 
 7. Add the shaderpack via in-game **Settings > Video Settings > Shader Packs**.
 Note: if you use shader packs, disregard step #5 and omit the Realistic Sky resource pack!
